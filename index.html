@@ -37,9 +37,60 @@ nav{position:sticky;top:0;z-index:20;background:#fff9f2d9;backdrop-filter:blur(1
 footer{text-align:center;padding:35px 15px 45px;color:#a48da8;font-size:12px}footer .heart{color:#d77eae;font-size:18px}
 .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#60486d;color:white;padding:11px 18px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:.3s;z-index:50}.toast.show{opacity:1}
 @media(max-width:700px){.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:#fff9f2;padding:18px;flex-direction:column;border-bottom:1px solid #efd9ea}.navlinks.show{display:flex}.menu{display:block}.hero{min-height:600px;padding:65px 0}.f1{left:2%}.f2{right:3%}.scrapbook{grid-template-columns:repeat(2,1fr);gap:12px}.photo{min-height:190px;padding:8px 8px 36px}.photo img,.photo .placeholder{height:145px}.caption{font-size:14px}.reasons-layout{grid-template-columns:1fr}.panel{padding:16px}.section{padding:58px 0}.universe{min-height:350px}}
+
+/* Proposal experience */
+body.proposal-locked{overflow:hidden}body.proposal-locked>nav,body.proposal-locked>header,body.proposal-locked>main,body.proposal-locked>footer{visibility:hidden}
+#proposalExperience{position:fixed;inset:0;z-index:1000;background:radial-gradient(ellipse at 50% 20%,#49345f 0%,#211b3b 52%,#100f25 100%);color:#fff2fc;overflow:auto}
+.proposal-screen{min-height:100svh;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 18px;position:relative;isolation:isolate}.proposal-screen[hidden]{display:none!important}
+.proposal-stars{position:absolute;inset:0;z-index:-1;opacity:.8;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#e8c9ff 1px,transparent 1.5px),radial-gradient(#ffcfe8 1px,transparent 1.5px);background-size:83px 83px,127px 127px,191px 191px;background-position:0 0,31px 44px,77px 19px;animation:starDrift 32s linear infinite}
+@keyframes starDrift{to{background-position:83px 166px,158px 171px,268px 210px}}
+.intro-kicker,.letter-label{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#e6bce6;font-weight:700}.proposal-title{font:600 clamp(38px,7vw,66px)/1.1 'Playfair Display',serif;margin:24px 0 8px}.proposal-title em{color:#f4b9df;font-weight:500}.proposal-subtitle{color:#d8c8e6;margin:0 0 24px;line-height:1.7}.text-link{border:0;background:none;color:#f4c7e5;text-decoration:underline;text-underline-offset:5px;padding:12px;font-weight:600}
+.envelope-button{width:190px;height:140px;position:relative;border:0;background:transparent;margin:18px 0 5px;filter:drop-shadow(0 18px 28px #05031188);animation:envelopeFloat 3.5s ease-in-out infinite}.envelope-button:focus-visible,.answer-yes:focus-visible{outline:3px solid #fff;outline-offset:5px}@keyframes envelopeFloat{50%{transform:translateY(-12px) rotate(1deg)}}
+.envelope-glow{position:absolute;inset:5px;border-radius:20px;background:#e9a9df;filter:blur(28px);opacity:.35}.envelope-back{position:absolute;inset:18px 5px 0;background:linear-gradient(145deg,#f9d9ed,#c58ed5);border-radius:12px}.envelope-front{position:absolute;inset:18px 5px 0;background:linear-gradient(145deg,#eeb6dc,#bb8bd2);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:0 0 12px 12px}.envelope-flap{position:absolute;top:18px;left:5px;width:calc(100% - 10px);height:78px;background:linear-gradient(145deg,#ffe6f4,#dda9e5);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .6s;z-index:2}.envelope-letter-icon{position:absolute;z-index:1;left:50%;top:54px;transform:translateX(-50%);font-size:36px;color:#fff; text-shadow:0 2px 12px #b46aa8}
+.envelope-button.opening .envelope-flap{transform:rotateX(180deg)}.envelope-button.opening{animation:envelopeOpen .8s forwards}@keyframes envelopeOpen{to{transform:translateY(-25px) scale(.92);opacity:0}}
+.letter-screen{justify-content:flex-start;padding:34px 16px;overflow-y:auto}.proposal-letter{width:min(620px,100%);margin:auto;background:linear-gradient(145deg,#fffaff,#fff2f8);color:#69516f;border:1px solid #f5d5ec;border-radius:25px;padding:clamp(24px,5vw,42px);box-shadow:0 25px 90px #08051888;text-align:left;animation:letterRise .8s both}.letter-sparkle{text-align:center;color:#d58bbd;font-size:23px;margin-bottom:12px}.proposal-letter h2{font:italic 34px 'Playfair Display',serif;color:#9b6596;margin:12px 0 18px}.proposal-letter p{font-size:14px;line-height:1.85;color:#806d87;margin:0 0 13px}.proposal-letter p.letter-signoff{font:italic 17px 'Playfair Display',serif;color:#a56f9c;text-align:right;margin:20px 0}.proposal-question{font:600 clamp(25px,5vw,36px) 'Playfair Display',serif;text-align:center;color:#805781;margin:20px 0 16px}.answer-buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.answer-yes{border:0;border-radius:999px;padding:14px 30px;color:white;font-weight:800;letter-spacing:.4px;background:linear-gradient(110deg,#df83b8,#a887d7);box-shadow:0 10px 25px #c57bb344;transition:.2s}.answer-yes:hover{transform:translateY(-3px) scale(1.03)}.answer-alt{background:linear-gradient(110deg,#b18ad9,#d887bb)}.proposal-letter p.answer-note{text-align:center;font-size:11px;color:#a18ba5;margin:15px 0 0}
+.galaxy-screen{background:#03040a url("galaxy-sky.png") center center/cover no-repeat;padding:0;overflow:hidden}.galaxy-screen canvas{position:absolute;inset:0;width:100%;height:100%}.galaxy-caption{position:absolute;top:8%;left:12px;right:12px;color:#e9d5fa;font:italic 18px 'Playfair Display',serif;text-shadow:0 2px 15px #000;text-align:center;pointer-events:none}.skip-galaxy{position:absolute;bottom:24px;border:1px solid #d9b8e8;background:#ffffff18;color:#f8eaff;border-radius:999px;padding:11px 18px;backdrop-filter:blur(8px);font-weight:600;opacity:0;pointer-events:none;transition:.3s}.skip-galaxy.visible{opacity:1;pointer-events:auto}
+@keyframes letterRise{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:none}}
+@media(max-width:600px){.proposal-letter{padding:24px 20px}.proposal-letter p{font-size:13px}.envelope-button{transform:scale(.9)}.answer-yes{padding:13px 24px}}
+
 </style>
 </head>
-<body>
+<body class="proposal-locked">
+
+<div id="proposalExperience" aria-label="A little surprise for Siya">
+  <section class="proposal-screen envelope-screen" id="envelopeScreen">
+    <div class="proposal-stars" aria-hidden="true"></div>
+    <div class="intro-kicker">a little surprise, made just for you</div>
+    <button class="envelope-button" id="openEnvelope" aria-label="Open your letter">
+      <span class="envelope-glow"></span><span class="envelope-back"></span>
+      <span class="envelope-letter-icon">♡</span><span class="envelope-flap"></span><span class="envelope-front"></span>
+    </button>
+    <h1 class="proposal-title">A letter for <em>Siyaaa</em></h1>
+    <p class="proposal-subtitle">There's something I've been wanting to tell you...</p>
+    <button class="text-link" id="tapEnvelope">Tap the envelope to open ♡</button>
+  </section>
+  <section class="proposal-screen letter-screen" id="letterScreen" hidden>
+    <article class="proposal-letter">
+      <div class="letter-sparkle">✧ &nbsp; ♡ &nbsp; ✧</div>
+      <div class="letter-label">a little note from my heart</div>
+      <h2>Dear Siyaaa,</h2>
+      <p>I know this might be a little unexpected, but I wanted to tell you something in a way that feels like me.</p>
+      <p>You have this lovely way of making ordinary moments feel special. Your smile, your little expressions, your kindness, and all the tiny things that make you <em>you</em> have become things I genuinely look forward to.</p>
+      <p>I don't know exactly what the future holds, and I don't want to make promises about things I can't predict. I just know that I'd really like to get to know you more, make beautiful memories together, and see where this little story could go.</p>
+      <p>So, there's one thing I've been wanting to ask...</p>
+      <p class="letter-signoff">With a little courage and lots of care, ♡</p>
+      <div class="proposal-question">Will you be mine? <span>🥺💗</span></div>
+      <div class="answer-buttons"><button class="answer-yes" id="yesOne">YES 💗</button><button class="answer-yes answer-alt" id="yesTwo">YES!! 💜</button></div>
+      <p class="answer-note">No pressure, truly. Your feelings matter most. ♡</p>
+    </article>
+  </section>
+  <section class="proposal-screen galaxy-screen" id="galaxyScreen" hidden>
+    <canvas id="galaxyCanvas" aria-label="Fixed constellation stars spelling ILY SIYA, with connecting lines drawing in"></canvas>
+    <div class="galaxy-caption" id="galaxyCaption">A little universe is getting something ready...</div>
+    <button class="skip-galaxy" id="skipGalaxy">Continue to our little universe →</button>
+  </section>
+</div>
+
 <nav><div class="wrap navinner"><div class="brand">a little world <span>♡</span></div><button class="menu" id="menuBtn" aria-label="Open menu">☰</button><div class="navlinks" id="navlinks"><a href="#scrapbook">Scrapbook</a><a href="#reasons">100 little things</a><a href="#universe">Our universe</a><a href="#gift">A surprise</a></div></div></nav>
 <header class="hero">
   <span class="float f1">♡</span><span class="float f2">✿</span><span class="float f3">✧</span><span class="float f4">♡</span>
@@ -47,20 +98,11 @@ footer{text-align:center;padding:35px 15px 45px;color:#a48da8;font-size:12px}foo
 </header>
 <main>
 <section class="section wrap" id="scrapbook"><div class="sectionhead"><div class="eyebrow">chapter one · little moments</div><h2 class="serif">Our Little Scrapbook</h2><p>A place for the moments worth keeping. Add your favourite photos whenever you're ready — each one can hold a tiny memory.</p></div>
-<div class="photo" style="--rot:-2deg">
-  <img src="images/photo1.jpg" alt="Our memory">
-  <div class="caption">A favourite moment ♡</div>
-</div>
-
-<div class="photo" style="--rot:2deg">
-  <img src="images/photo2.jpeg" alt="A special memory">
-  <div class="caption">Your beautiful smile</div>
-</div>
-
-<div class="photo" style="--rot:-1deg">
-  <img src="images/photo3.png" alt="A lovely memory">
-  <div class="caption">A little sunshine</div>
-</div>
+<div class="panel"><div class="scrapbook" id="scrapbookGrid">
+<div class="photo" style="--rot:-2deg"><img src="images/photo1.jpg" alt="Our memory"><div class="caption">A favourite moment ♡</div></div>
+<div class="photo" style="--rot:2deg"><img src="images/photo2.jpg" alt="A special memory"><div class="caption">Your beautiful smile</div></div>
+<div class="photo" style="--rot:-1deg"><img src="images/photo3.jpg" alt="A lovely memory"><div class="caption">A little sunshine</div></div>
+</div><div class="uploadrow"><input type="file" id="photoInput" accept="image/*" multiple aria-label="Choose photos"><button class="soft" id="addPhotos">Add photos ♡</button></div></div>
 </section>
 <section class="section wrap" id="reasons"><div class="sectionhead"><div class="eyebrow">chapter two · just because</div><h2 class="serif">100 Little Things I Adore About You</h2><p>One click, one little reminder. The best reasons are the ones that feel true.</p></div>
 <div class="reasons-layout"><div class="reason-note"><div><div class="reason-number" id="reasonCount">little thing 01 / 100</div><div class="reason-text" id="reasonText">The way your smile can make an ordinary day feel a little brighter.</div><div class="reason-controls"><button class="soft" id="prevReason">←</button><button class="primary" id="nextReason">Another one ♡</button></div></div></div><div class="panel"><h3 class="serif" style="font-size:27px;color:#9c6e9c;margin:4px 0 12px">A small reminder</h3><p style="line-height:1.9;color:#8e7b96">You don't have to do anything extraordinary to be appreciated. The little things — your laugh, your kindness, your way of seeing the world — are already lovely.</p><p style="line-height:1.9;color:#8e7b96">Some of these reasons are little prompts for you to personalise. Swap in the details only you would know about Siyaaa.</p><div style="font-size:24px;color:#d88ab7">♡ ✧ ♡</div></div></div>
@@ -79,7 +121,7 @@ const reasons=[
 "How effortlessly cute you can be.","The way your eyes light up when you're happy.","Your ability to make me laugh.","The little surprises in your personality.","Your creativity.","The way you care about the people around you.","Your dreams and ambitions.","The things you're passionate about.","Your calm moments.","Your happy chaos.",
 "Because you don't need to pretend to be anyone else.","Your natural beauty.","The way you brighten a room just by being in it.","Your little reactions.","Your sweet messages.","The way you make time feel faster when we talk.","Your strength, even on difficult days.","Your thoughtful questions.","The way you notice tiny details.","The fact that you're one of a kind.",
 "Your sense of wonder.","Your courage to be yourself.","The way you make me want to be more thoughtful.","Your lovely personality.","The little things that make you laugh.","Your warmth.","Your ability to make memories out of simple moments.","The way you express yourself.","Your kindness to others.","Your beautiful mind.",
-"Your adorable random moments.","The way you make a simple hello feel nice.","The way you healed me by just being a part of my life, now whole world","Your lovely sense of style.","Your resilience.","Your gentle honesty.","The way you bring your own colour to every day.","Your little victories.","Your anger feels cute","Your realness.",
+"Your adorable random moments.","The way you make a simple hello feel nice.","The way having you in my life makes my world feel a little brighter","Your lovely sense of style.","Your resilience.","Your gentle honesty.","The way you bring your own colour to every day.","Your little victories.","Even your little grumpy moments can make me smile","Your realness.",
 "Because you deserve to be appreciated just as you are.","The way you can be both strong and soft.","Your unexpected jokes.","Your thoughtful gestures.","Your lovely perspective.","The way you make the world feel a little less ordinary.","The little things that make you different.","Your smile in my imagination when I think of you.","The possibility of more memories still to come.","Because there's always another reason to appreciate you.",
 "And one more: you don't have to be perfect to be wonderful.","And another: you're already someone worth celebrating.","And the simplest one of all — I'm glad I got to know you.","And this one is just for your smile.","Because you make being thoughtful feel easy.","Because your story is still unfolding.","Because there are so many little things left to discover.","Because you deserve good things, today and always.","Because this page exists just to remind you.","Because, Siyaaa, you're wonderfully you."
 ];
@@ -87,14 +129,87 @@ let reasonIndex=0;
 function showReason(){document.getElementById('reasonText').textContent=reasons[reasonIndex];document.getElementById('reasonCount').textContent=`little thing ${String(reasonIndex+1).padStart(2,'0')} / 100`}
 document.getElementById('nextReason').onclick=()=>{reasonIndex=(reasonIndex+1)%100;showReason()};
 document.getElementById('prevReason').onclick=()=>{reasonIndex=(reasonIndex+99)%100;showReason()};
-const messages=["Your smile is a tiny kind of magic. ♡","You make ordinary moments feel special.","Never forget how much loveliness you bring into the world.","You deserve a day as lovely as you are.","Keep being your adorable, and being mine.","A little star reminder: you're appreciated.","I hope something makes you smile today.","The world is a little brighter with you in it."];
+const messages=["Your smile is a tiny kind of magic. ♡","You make ordinary moments feel special.","Never forget how much loveliness you bring into the world.","You deserve a day as lovely as you are.","Keep being your adorable, wonderful self.","A little star reminder: you're appreciated.","I hope something makes you smile today.","The world is a little brighter with you in it."];
 const sky=document.getElementById('sky');
 for(let i=0;i<18;i++){let b=document.createElement('button');b.className='star';b.textContent=i%3===0?'✦':'✧';b.setAttribute('aria-label','Reveal a star message');b.style.left=(7+(i*37)%86)+'%';b.style.top=(9+(i*53)%78)+'%';b.style.animationDelay=(i%5)*.3+'s';b.onclick=()=>{document.getElementById('starMessage').textContent=messages[i%messages.length]};sky.appendChild(b)}
 document.getElementById('openGift').onclick=()=>{document.getElementById('giftBox').classList.add('open');document.getElementById('letter').classList.add('show');document.getElementById('openGift').textContent='A little reminder, just for you ♡';document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'nearest'})};
-function toast(t){let el=document.getElementById('toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2200)}3
+function toast(t){let el=document.getElementById('toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2200)}
 document.getElementById('addPhotos').onclick=()=>document.getElementById('photoInput').click();
 document.getElementById('photoInput').addEventListener('change',e=>{let files=[...e.target.files];let grid=document.getElementById('scrapbookGrid');files.forEach((file,i)=>{if(!file.type.startsWith('image/'))return;let url=URL.createObjectURL(file);let card=document.createElement('div');card.className='photo';card.style.setProperty('--rot',((i%3)-1)+'deg');let img=document.createElement('img');img.src=url;img.alt='A scrapbook memory';let cap=document.createElement('div');cap.className='caption';cap.textContent='A little memory ♡';card.append(img,cap);grid.append(card)});if(files.length)toast('Your memories have been added ♡');e.target.value=''});
 document.getElementById('menuBtn').onclick=()=>document.getElementById('navlinks').classList.toggle('show');
 document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('show')));
 </script>
+
+<script>
+(()=>{
+ const experience=document.getElementById('proposalExperience');
+ const envelope=document.getElementById('envelopeScreen');
+ const letter=document.getElementById('letterScreen');
+ const galaxy=document.getElementById('galaxyScreen');
+ const envBtn=document.getElementById('openEnvelope');
+ let started=false, animationFrame=0;
+ function openLetter(){if(started)return;started=true;envBtn.classList.add('opening');setTimeout(()=>{envelope.hidden=true;letter.hidden=false;letter.scrollTop=0;},520)}
+ envBtn.addEventListener('click',openLetter);document.getElementById('tapEnvelope').addEventListener('click',openLetter);
+ document.getElementById('yesOne').addEventListener('click',beginGalaxy);document.getElementById('yesTwo').addEventListener('click',beginGalaxy);
+ document.getElementById('skipGalaxy').addEventListener('click',finishExperience);
+ function beginGalaxy(){letter.hidden=true;galaxy.hidden=false;document.body.classList.add('proposal-locked');runGalaxy()}
+ function finishExperience(){cancelAnimationFrame(animationFrame);experience.remove();document.body.classList.remove('proposal-locked');window.scrollTo({top:0,behavior:'instant'});}
+ const canvas=document.getElementById('galaxyCanvas'),ctx=canvas.getContext('2d');
+ let w=0,h=0,dpr=1,stars=[],paths=[],startTime=0,finished=false;
+ const sky=new Image();sky.src='galaxy-sky.png';
+ // Constellation paths are placed over the supplied real-sky photograph.
+ const glyphs={
+  I:[[[.5,0],[.5,1]]],
+  L:[[[.08,0],[.08,1],[.94,1]]],
+  Y:[[[.05,0],[.5,.48],[.95,0]],[[.5,.48],[.5,1]]],
+  S:[[[.92,.08],[.72,0],[.25,0],[.06,.18],[.12,.43],[.82,.57],[.94,.78],[.78,1],[.2,1],[.04,.9]]],
+  A:[[[.04,1],[.48,0],[.56,0],[.96,1]],[[.22,.63],[.78,.63]]]
+ };
+ function addGlyph(ch,x,y,cw,chh,spacing){
+  for(const stroke of glyphs[ch]){
+   const pts=[];
+   for(let k=0;k<stroke.length-1;k++){
+    const a=stroke[k],b=stroke[k+1],ax=x+a[0]*cw,ay=y+a[1]*chh,bx=x+b[0]*cw,by=y+b[1]*chh;
+    const len=Math.hypot(bx-ax,by-ay),count=Math.max(1,Math.ceil(len/spacing));
+    for(let n=0;n<count;n++){const t=n/count;pts.push({x:ax+(bx-ax)*t,y:ay+(by-ay)*t});}
+   }
+   const last=stroke[stroke.length-1];pts.push({x:x+last[0]*cw,y:y+last[1]*chh});
+   const chain=[];
+   pts.forEach((pt,i)=>{const star={x:pt.x,y:pt.y,r:i%5===0?1.7:1.05,twinkle:Math.random()*6.28};stars.push(star);chain.push(stars.length-1)});
+   paths.push(chain);
+  }
+ }
+ function makeConstellation(){
+  stars=[];paths=[];
+  const cw=Math.min(w*.115,76),chh=cw*1.12,gap=cw*.18,space=Math.max(10,cw*.24);
+  function row(word,cy){const total=word.length*cw+(word.length-1)*gap;let x=(w-total)/2;for(const ch of word){addGlyph(ch,x,cy-chh/2,cw,chh,space);x+=cw+gap;}}
+  row('ILY',h*.43);row('SIYA',h*.66);
+ }
+ function resize(){const r=galaxy.getBoundingClientRect();dpr=Math.min(window.devicePixelRatio||1,2);w=r.width;h=r.height;canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);makeConstellation();}
+ function drawSky(){
+  if(!sky.complete||!sky.naturalWidth)return;
+  const scale=Math.max(w/sky.naturalWidth,h/sky.naturalHeight),sw=w/scale,sh=h/scale,sx=(sky.naturalWidth-sw)/2,sy=(sky.naturalHeight-sh)/2;
+  ctx.drawImage(sky,sx,sy,sw,sh,0,0,w,h);
+ }
+ function draw(now){if(!startTime)startTime=now;const elapsed=now-startTime;ctx.clearRect(0,0,w,h);drawSky();
+  // The photographic sky remains untouched; only the selected constellation stars twinkle.
+  const progress=Math.min(1,Math.max(0,(elapsed-650)/5700));
+  const totalSegments=paths.reduce((sum,chain)=>sum+Math.max(0,chain.length-1),0);
+  const revealedSegments=progress*totalSegments;let segmentIndex=0;
+  ctx.lineWidth=.8;ctx.lineCap='round';ctx.shadowBlur=3;ctx.shadowColor='#d6e4ff';
+  paths.forEach(chain=>{for(let i=0;i<chain.length-1;i++){
+   const amount=Math.max(0,Math.min(1,revealedSegments-segmentIndex));
+   if(amount>0){const a=stars[chain[i]],b=stars[chain[i+1]];ctx.strokeStyle=`rgba(225,235,255,${.78*amount})`;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(a.x+(b.x-a.x)*amount,a.y+(b.y-a.y)*amount);ctx.stroke();}
+   segmentIndex++;
+  }});
+  ctx.shadowBlur=0;
+  stars.forEach((p,i)=>{const tw=.68+.32*Math.sin(now*.0022+p.twinkle);ctx.globalAlpha=tw;ctx.shadowBlur=(i%5===0?10:5);ctx.shadowColor='#d9e8ff';ctx.fillStyle='#f5f7ff';ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();});ctx.globalAlpha=1;ctx.shadowBlur=0;
+  if(progress>.98){ctx.textAlign='center';ctx.font='italic 14px Georgia,serif';ctx.fillStyle='rgba(255,255,255,.82)';ctx.fillText('written among the stars, just for you ♡',w/2,Math.min(h*.88,h-58));}
+  if(progress>=1&&!finished){finished=true;document.getElementById('galaxyCaption').textContent='ILY SIYA ✨';document.getElementById('skipGalaxy').classList.add('visible');setTimeout(finishExperience,4800);return;}
+  animationFrame=requestAnimationFrame(draw);
+ }
+ function runGalaxy(){resize();startTime=0;finished=false;document.getElementById('galaxyCaption').textContent='Watch the stars connect, just for you...';document.getElementById('skipGalaxy').classList.remove('visible');animationFrame=requestAnimationFrame(draw);window.addEventListener('resize',resize,{passive:true});}
+})();
+</script>
+
 </body></html>
